@@ -1,0 +1,87 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "optional": "optional"
+  },
+  "tabs": {
+    "dashboard": "Dashboard",
+    "fillUps": "Fill-ups",
+    "maintenance": "Maintenance",
+    "stats": "Stats",
+    "settings": "Settings"
+  },
+  "fillUp": {
+    "addTitle": "Confirm fill-up",
+    "scannedFromPump": "Scanned from pump",
+    "scannedSubtitle": "Price and volume prefilled",
+    "vehicle": "Vehicle",
+    "date": "Date",
+    "odometer": "Odometer",
+    "volume": "Gallons",
+    "totalCost": "Total cost",
+    "pricePerUnit": "{{price}} per gallon",
+    "fullTank": "Full tank",
+    "station": "Station",
+    "stationNearYou": "near you",
+    "enterManually": "Enter manually",
+    "saveButton": "Save fill-up",
+    "enableCameraScanning": "Enable camera scanning"
+  },
+  "maintenance": {
+    "addTitle": "Log maintenance",
+    "pickType": "What did you do?",
+    "custom": "Custom…",
+    "addCustomType": "Add custom type",
+    "selected": "Selected: {{type}}",
+    "cost": "Cost",
+    "saveButton": "Save entry",
+    "dueInMiles": "due in {{miles}} mi",
+    "vsLastTime": "{{delta}} vs last time",
+    "firstLogged": "first logged",
+    "presets": {
+      "oilChange": "Oil change",
+      "tiresRotated": "Tires rotated",
+      "wiperBlades": "Wiper blades",
+      "sparkPlugs": "Spark plugs",
+      "airFilter": "Air filter",
+      "battery": "Battery"
+    }
+  },
+  "stats": {
+    "avgMpg": "Avg MPG",
+    "spent90d": "Spent, 90d",
+    "mpgTrend": "MPG trend",
+    "spendTrend": "Spend trend",
+    "maintenanceCostHistory": "Maintenance cost history",
+    "allVehicles": "All vehicles"
+  },
+  "settings": {
+    "vehicles": "Vehicles",
+    "addVehicle": "Add vehicle",
+    "data": "Data",
+    "exportCsv": "Export to CSV",
+    "vehicleData": "Vehicle data (year/make/model)",
+    "lastUpdated": "Last updated {{date}}",
+    "preferences": "Preferences",
+    "distanceUnit": "Distance unit",
+    "currency": "Currency",
+    "miles": "Miles",
+    "kilometers": "Kilometers"
+  },
+  "vehicle": {
+    "name": "Name",
+    "namePlaceholder": "Your own name for this vehicle",
+    "year": "Year",
+    "make": "Make",
+    "model": "Model",
+    "maintenanceIntervals": "Maintenance intervals",
+    "intervalOverrideHint": "Overrides the default interval for this vehicle only"
+  },
+  "permissions": {
+    "cameraExplain": "Used to scan the pump display so we can prefill your fill-up details.",
+    "locationExplain": "Used to suggest nearby station names. Never used in the background."
+  }
+}

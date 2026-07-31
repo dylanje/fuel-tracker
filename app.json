@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Fuel Tracker",
+    "slug": "fuel-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourcompany.fueltracker",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to scan the pump display so we can prefill your fill-up details.",
+        "NSLocationWhenInUseUsageDescription": "Used to suggest nearby gas station names. Never used in the background."
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.fueltracker",
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Used to scan the pump display so we can prefill your fill-up details."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": false,
+          "locationWhenInUsePermission": "Used to suggest nearby gas station names. Never used in the background."
+        }
+      ]
+    ]
+  }
+}
