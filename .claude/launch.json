@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "fuel-tracker",
+      "runtimeExecutable": "C:\\Windows\\System32\\cmd.exe",
+      "runtimeArgs": ["/c", "SET PATH=C:\\Program Files\\nodejs;%PATH% && npx expo start"],
+      "port": 8081
+    }
+  ]
+}
